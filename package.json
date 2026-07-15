@@ -13,7 +13,7 @@
   "license": "ISC",
   "dependencies": {
     "chalk": "^4.1.1",
-    "npm": "^7.17.0"
+    "npm": "^11.9.0"
   },
   "devDependencies": {
     "@types/chalk": "^2.2.0",
